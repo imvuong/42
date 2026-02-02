@@ -31,7 +31,7 @@ fi
 
 # Start websockify in background to serve the VNC connection via web
 websockify -D \
-    --web=/usr/share/novnc/ \
+    --web=/opt/novnc/ \
     --cert=~/novnc.pem 80 localhost:5901
 
 # Wait a bit more for websockify to start
